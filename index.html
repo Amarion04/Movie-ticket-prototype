@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>index.html</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Movie Ticket Booking System</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="manager.html">Manager Dashboard</a>
+        <a href="help.html">Help</a>
+      </div>
+    </div>
+  </nav>
+  <main class="container">
+    
+<section class="hero">
+  <div class="card card-pad">
+    <span class="badge">Customer Ticket Purchase Flow</span>
+    <h1 style="margin-top:12px">Book movie tickets in a few simple steps</h1>
+    <p>This prototype lets a customer browse movies, choose a showtime, pick seats, and complete a ticket purchase. It also includes manager pages for movie management and sales reporting.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#movies">Start Booking</a>
+      <a class="btn btn-secondary" href="manager.html">Open Manager Dashboard</a>
+    </div>
+  </div>
+  <div class="card card-pad">
+    <h2>How to test this prototype</h2>
+    <ol>
+      <li>Choose a movie from the list below.</li>
+      <li>Select a showtime and seat.</li>
+      <li>Enter any test payment information at checkout.</li>
+      <li>View the confirmation screen.</li>
+      <li>Open the manager dashboard to see reports.</li>
+    </ol>
+    <p class="muted">No login is required for Sprint 1.</p>
+  </div>
+</section>
+<section id="movies">
+  <h2>Now Showing</h2>
+  <div id="movie-list" class="grid-3"></div>
+</section>
+
+  </main>
+  <div class="footer">Sprint 1 Prototype • Static website prototype with customer and manager flows</div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

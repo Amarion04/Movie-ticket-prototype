@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>checkout.html</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Movie Ticket Booking System</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="manager.html">Manager Dashboard</a>
+        <a href="help.html">Help</a>
+      </div>
+    </div>
+  </nav>
+  <main class="container">
+    
+<section class="grid-2">
+  <div class="card card-pad">
+    <h2>Checkout</h2>
+    <div id="checkout-summary" class="summary"></div>
+  </div>
+  <div class="card card-pad">
+    <h2>Payment Information</h2>
+    <form id="payment-form" onsubmit="confirmBooking(event)">
+      <div class="form-group">
+        <label for="customerName">Full Name</label>
+        <input id="customerName" type="text" placeholder="Enter your name">
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter your email">
+      </div>
+      <div class="form-group">
+        <label for="cardNumber">Card Number</label>
+        <input id="cardNumber" type="text" placeholder="Use any test number">
+      </div>
+      <div id="checkout-message" style="margin-bottom:14px"></div>
+      <div class="actions">
+        <a class="btn btn-secondary" href="seat-selection.html">Back to Seats</a>
+        <button class="btn btn-primary" type="submit">Confirm Purchase</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+  </main>
+  <div class="footer">Sprint 1 Prototype • Static website prototype with customer and manager flows</div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
